@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kecerdasan Buatan / AI — Arsip Julian Arya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f5f3ef;--surface:#ffffff;--border:#e2ddd6;--border2:#ccc8c0;
+      --ink:#1a1814;--ink2:#4a4640;--muted:#8a8278;
+      --accent:#8b5cf6;--accent-s:#f3f0fe;
+      --serif:'Instrument Serif',Georgia,serif;
+      --mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.65;}
+    nav{
+      position:sticky;top:0;z-index:100;
+      background:rgba(245,243,239,0.88);backdrop-filter:blur(12px);
+      border-bottom:1px solid var(--border);
+      padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:56px;
+    }
+    .nav-logo{font-family:var(--mono);font-size:13px;color:var(--ink2);text-decoration:none;}
+    .nav-logo span{color:var(--accent);}
+    .breadcrumb{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px;}
+    .breadcrumb a{color:var(--muted);text-decoration:none;transition:color .2s;}
+    .breadcrumb a:hover{color:var(--accent);}
+
+    header{padding:48px 40px 32px;border-bottom:1px solid var(--border);}
+    .accent-bar{width:36px;height:3px;background:var(--accent);border-radius:2px;margin-bottom:16px;}
+    .header-code{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:8px;}
+    header h1{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.8rem);font-weight:400;margin-bottom:6px;}
+    header p{color:var(--muted);font-size:0.85rem;font-family:var(--mono);}
+
+    main{max-width:900px;margin:0 auto;padding:40px 40px 80px;}
+
+    .section-label{
+      font-family:var(--mono);font-size:11px;letter-spacing:.12em;
+      text-transform:uppercase;color:var(--muted);
+      margin:40px 0 14px;display:flex;align-items:center;gap:12px;
+    }
+    .section-label::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .list{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;}
+
+    .item{
+      background:var(--surface);border:1px solid var(--border);
+      border-radius:var(--radius);padding:16px 20px;
+      display:flex;align-items:center;gap:16px;
+      text-decoration:none;color:var(--ink);
+      transition:border-color .2s,transform .15s;
+    }
+    .item:hover{border-color:var(--accent);transform:translateX(4px);}
+    .item-num{font-family:var(--mono);font-size:12px;color:var(--accent);min-width:30px;font-weight:500;}
+    .item-body{flex:1;}
+    .item-body h3{font-size:0.95rem;font-weight:600;margin-bottom:3px;}
+    .item-body p{font-size:0.8rem;color:var(--muted);}
+    .item-badge{
+      font-family:var(--mono);font-size:10px;
+      background:var(--accent-s);border:1px solid var(--accent);
+      color:var(--accent);border-radius:6px;padding:3px 8px;white-space:nowrap;
+    }
+    .item-arrow{color:var(--muted);font-size:16px;}
+
+    .add-hint{
+      border:1px dashed var(--border2);border-radius:var(--radius);
+      padding:16px 20px;font-family:var(--mono);font-size:11px;
+      color:var(--muted);text-align:center;margin-top:4px;
+    }
+
+    footer{
+      border-top:1px solid var(--border);text-align:center;padding:28px 40px;
+      font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:40px;
+    }
+
+    @keyframes fadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+    .item{animation:fadeUp .3s ease both;}
+    .item:nth-child(1){animation-delay:.04s;} .item:nth-child(2){animation-delay:.08s;}
+    .item:nth-child(3){animation-delay:.12s;} .item:nth-child(4){animation-delay:.16s;}
+    .item:nth-child(5){animation-delay:.20s;}
+
+    @media(max-width:680px){nav{padding:0 20px;}header,main{padding-left:20px;padding-right:20px;}}
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="../../index.html"><span>//</span> julian.arya</a>
+  <div class="breadcrumb">
+    <a href="../index.html">Arsip Akademik</a>
+    <span>/</span>
+    <span>KKA</span>
+  </div>
+</nav>
+
+<header>
+  <div class="accent-bar"></div>
+  <div class="header-code">KKA</div>
+  <h1>Kecerdasan Buatan / AI</h1>
+  <p>X TKC &nbsp;·&nbsp; SMK Negeri 1 Purworejo &nbsp;·&nbsp; 2025/2026</p>
+</header>
+
+<main>
+
+  <!-- ── MODUL / E-BOOK ── -->
+  <div class="section-label">Modul & E-Book</div>
+  <div class="list">
+
+    <a href="GANTI_LINK_GDRIVE_1" target="_blank" class="item">
+      <span class="item-num">01</span>
+      <div class="item-body">
+        <h3>Nama Modul / Bab 1</h3>
+        <p>Deskripsi singkat isi modul ini</p>
+      </div>
+      <span class="item-badge">PDF</span>
+      <span class="item-arrow">↗</span>
+    </a>
+
+    <a href="GANTI_LINK_GDRIVE_2" target="_blank" class="item">
+      <span class="item-num">02</span>
+      <div class="item-body">
+        <h3>Nama Modul / Bab 2</h3>
+        <p>Deskripsi singkat isi modul ini</p>
+      </div>
+      <span class="item-badge">PDF</span>
+      <span class="item-arrow">↗</span>
+    </a>
+
+    <div class="add-hint">+ Duplikat blok &lt;a class="item"&gt; di atas untuk tambah modul baru</div>
+  </div>
+
+  <!-- ── TUGAS ONLINE ── -->
+  <div class="section-label">Tugas Online</div>
+  <div class="list">
+
+    <a href="GANTI_LINK_TUGAS_1" target="_blank" class="item">
+      <span class="item-num">T1</span>
+      <div class="item-body">
+        <h3>Nama Tugas 1</h3>
+        <p>Keterangan / deadline / semester</p>
+      </div>
+      <span class="item-badge">Tugas</span>
+      <span class="item-arrow">↗</span>
+    </a>
+
+    <div class="add-hint">+ Duplikat blok di atas untuk tambah tugas baru</div>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2025 Julian Arya Adinugraha &nbsp;·&nbsp; X TKC SMK Negeri 1 Purworejo
+</footer>
+</body>
+</html>
