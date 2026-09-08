@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arsip Akademik — Kelas XI — Julian Arya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#f5f3ef; --surface:#ffffff; --border:#e2ddd6; --border2:#ccc8c0;
+      --ink:#1a1814; --ink2:#4a4640; --muted:#8a8278;
+      --accent:#2b5be8; --accent-s:#e8f0ff;
+      --serif:'Instrument Serif',Georgia,serif;
+      --mono:'DM Mono',monospace;
+      --sans:'DM Sans',sans-serif;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.65;}
+
+    nav{
+      position:sticky;top:0;z-index:100;
+      background:rgba(245,243,239,0.88);backdrop-filter:blur(12px);
+      border-bottom:1px solid var(--border);
+      padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:56px;
+    }
+    .nav-logo{font-family:var(--mono);font-size:13px;color:var(--ink2);text-decoration:none;}
+    .nav-logo span{color:var(--accent);}
+    .nav-back{font-size:13px;color:var(--muted);text-decoration:none;font-weight:500;transition:color .2s;}
+    .nav-back:hover{color:var(--ink);}
+
+    header{max-width:1100px;margin:0 auto;padding:60px 40px 40px;}
+    .header-tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px;}
+    header h1{font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);font-weight:400;margin-bottom:10px;}
+    header p{color:var(--muted);font-size:0.9rem;font-family:var(--mono);}
+
+    main{max-width:1100px;margin:0 auto;padding:0 40px 80px;}
+
+    .section-label{
+      font-family:var(--mono);font-size:11px;letter-spacing:.12em;
+      text-transform:uppercase;color:var(--muted);
+      margin:48px 0 16px;display:flex;align-items:center;gap:12px;
+    }
+    .section-label::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;}
+
+    .card{
+      background:var(--surface);border:1px solid var(--border);
+      border-radius:var(--radius);padding:22px 24px;
+      text-decoration:none;color:var(--ink);
+      display:flex;flex-direction:column;gap:8px;
+      transition:border-color .2s,transform .15s;
+      position:relative;overflow:hidden;
+    }
+    .card::after{
+      content:'';position:absolute;left:0;top:0;bottom:0;
+      width:3px;background:var(--c,var(--accent));
+      opacity:0;transition:opacity .2s;
+    }
+    .card:hover{border-color:var(--c,var(--accent));transform:translateX(3px);}
+    .card:hover::after{opacity:1;}
+
+    .card-code{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--c,var(--accent));text-transform:uppercase;}
+    .card h3{font-size:0.95rem;font-weight:600;line-height:1.3;}
+    .card p{font-size:0.8rem;color:var(--muted);flex:1;}
+    .card-meta{font-family:var(--mono);font-size:10px;color:var(--border2);margin-top:4px;}
+
+    .status-badge{
+      font-family:var(--sans);font-size:11px;font-weight:500;
+      padding:3px 10px;border-radius:20px;border:1px solid;
+    }
+    .status-archive{background:#f0efec;color:#8a8278;border-color:var(--border2);}
+    .status-active{background:#eafaf1;color:#16a34a;border-color:#86efac;}
+
+    /* warna per mapel */
+    .c-blue{--c:#2b5be8;} .c-teal{--c:#0ea5e9;} .c-green{--c:#22c55e;}
+    .c-amber{--c:#f59e0b;} .c-red{--c:#ef4444;} .c-purple{--c:#8b5cf6;}
+    .c-pink{--c:#ec4899;} .c-orange{--c:#f97316;} .c-rose{--c:#e11d48;}
+    .c-indigo{--c:#6366f1;} .c-gold{--c:#eab308;} .c-cyan{--c:#06b6d4;}
+    .c-fuchsia{--c:#d946ef;} .c-slate{--c:#475569;}
+
+    footer{
+      border-top:1px solid var(--border);
+      text-align:center;padding:28px 40px;
+      font-family:var(--mono);font-size:11px;color:var(--muted);
+    }
+
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+    .card{animation:fadeUp .35s ease both;}
+    .card:nth-child(1){animation-delay:.04s;} .card:nth-child(2){animation-delay:.08s;}
+    .card:nth-child(3){animation-delay:.12s;} .card:nth-child(4){animation-delay:.16s;}
+    .card:nth-child(5){animation-delay:.20s;} .card:nth-child(6){animation-delay:.24s;}
+    .card:nth-child(7){animation-delay:.28s;} .card:nth-child(8){animation-delay:.32s;}
+
+    @media(max-width:680px){
+      nav,header,main{padding-left:20px;padding-right:20px;}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="../../index.html"><span>//</span> julian.arya</a>
+  <a class="nav-back" href="../index.html">← Arsip Akademik</a>
+</nav>
+
+<header>
+  <div class="header-tag">// arsip akademik <span class="status-badge status-active">Aktif — Semester 1</span></div>
+  <h1>E-Modul & Tugas Online</h1>
+  <p>XI TITL C &nbsp;·&nbsp; SMK Negeri 1 Purworejo &nbsp;·&nbsp; 2026/2027</p>
+</header>
+
+<main>
+
+  <div class="section-label">Mata Pelajaran Kejuruan</div>
+  <div class="grid">
+    <a href="iml.html" class="card c-slate">
+      <div class="card-code">IML</div>
+      <h3>Instalasi Mesin Listrik</h3>
+      <p>Modul, materi, dan tugas instalasi mesin listrik</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="itl.html" class="card c-indigo">
+      <div class="card-code">ITL</div>
+      <h3>Instalasi Tenaga Listrik</h3>
+      <p>Modul, materi, dan tugas instalasi tenaga listrik</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="ipl.html" class="card c-gold">
+      <div class="card-code">IPL</div>
+      <h3>Instalasi Penerangan Listrik</h3>
+      <p>Modul, materi, dan tugas instalasi penerangan listrik</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="pendingin.html" class="card c-cyan">
+      <div class="card-code">PENDINGIN</div>
+      <h3>Teknik Pendingin</h3>
+      <p>Modul, materi, dan tugas teknik pendingin</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="kik.html" class="card c-fuchsia">
+      <div class="card-code">KIK</div>
+      <h3>Kreatif Inovasi Kewirausahaan</h3>
+      <p>Materi kewirausahaan dan proposal usaha</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+  </div>
+
+  <div class="section-label">Mata Pelajaran Umum Utama</div>
+  <div class="grid">
+    <a href="binggris.html" class="card c-blue">
+      <div class="card-code">BING</div>
+      <h3>Bahasa Inggris</h3>
+      <p>Modul per sub-bab, tugas, dan materi tiap semester</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="matematika.html" class="card c-green">
+      <div class="card-code">MTK</div>
+      <h3>Matematika</h3>
+      <p>Modul, latihan soal, dan tugas matematika</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="bind.html" class="card c-rose">
+      <div class="card-code">BIND</div>
+      <h3>Bahasa Indonesia</h3>
+      <p>Modul, teks, dan tugas bahasa Indonesia</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+  </div>
+
+  <div class="section-label">Mata Pelajaran Umum Lainnya</div>
+  <div class="grid">
+    <a href="pp.html" class="card c-red">
+      <div class="card-code">PP</div>
+      <h3>Pendidikan Pancasila</h3>
+      <p>Materi PKn, Pancasila, dan kewarganegaraan</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="sejarah.html" class="card c-amber">
+      <div class="card-code">SEJ</div>
+      <h3>Sejarah</h3>
+      <p>Modul dan materi sejarah Indonesia & dunia</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="pai.html" class="card c-green">
+      <div class="card-code">PAI</div>
+      <h3>Pend. Agama Islam</h3>
+      <p>Modul, tugas, dan materi PAI</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="pjok.html" class="card c-teal">
+      <div class="card-code">OR / PJOK</div>
+      <h3>Olahraga</h3>
+      <p>Materi teori olahraga dan tugas PJOK</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+    <a href="jawa.html" class="card c-orange">
+      <div class="card-code">JAWA</div>
+      <h3>Bahasa Jawa</h3>
+      <p>Modul dan materi bahasa Jawa</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+  </div>
+
+  <div class="section-label">Layanan & Kegiatan Sekolah</div>
+  <div class="grid">
+    <a href="bk.html" class="card c-purple">
+      <div class="card-code">BK</div>
+      <h3>Bimbingan Konseling</h3>
+      <p>Tugas online, materi, dan arsip BK</p>
+      <div class="card-meta">Kelas XI</div>
+    </a>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2026 Julian Arya Adinugraha &nbsp;·&nbsp; XI TITL C SMK Negeri 1 Purworejo
+</footer>
+</body>
+</html>
