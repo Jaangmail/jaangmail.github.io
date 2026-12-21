@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /arsip/
+
+Sitemap: https://jaangmail.github.io/sitemap.xml
