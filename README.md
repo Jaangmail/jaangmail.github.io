@@ -53,7 +53,7 @@ Setiap push ke branch `main` otomatis dipublikasikan oleh GitHub Pages
 
 ## Proyek terkait
 
-- **workflow-n8n** — kumpulan workflow otomasi n8n (segera hadir).
+- [**workflow-n8n**](https://github.com/Jaangmail/workflow-n8n) — tiga proyek otomasi pesan dengan n8n dan AI Agent.
 
 ## Kontak
 
